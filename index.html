@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>resume</title>
+    
+    <!-- 1. Bootstrap CSS  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+    <!-- 2. Google Fonts (Sarabun) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Navbar (Toggle Navbar) -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top" style="backdrop-filter: blur(10px); background-color: rgba(255,255,255,0.9);">
+        <div class="container">
+            <!-- Brand -->
+            <a class="navbar-brand rainbow-text fs-4" href="#">My Resume</a>
+            
+            <!-- Hamburger Button (Mobile) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Menu Links (นำทางด้วย Anchor Link) -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link" href="#about">About Me</a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link" href="#objective">Objective</a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link" href="#activities">Activities</a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link" href="#military">Military</a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link" href="#experience">Work Experience</a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link" href="#licenses">Certificate</a>
+                    </li>
+                    <li class="nav-item mx-lg-2">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="container my-5">
+        <div class="row align-items-center gy-4">
+            <!-- 1. รูปประจำตัว (วงกลม) -->
+            <div class="col-lg-3 text-center text-lg-start">
+                <div class="profile-img-wrapper">
+                    <img src="download.png" 
+                         alt="Supachok Chompupuen's profile picture" 
+                         class="profile-img rounded-circle"
+                         onerror="this.src='https://placehold.co/150x150/E2E8F0/333?text=Profile'; this.onerror=null;">
+                </div>
+            </div>
+            
+            <!-- 2. ชื่อ-นามสกุล (h1) และ QR Code -->
+            <div class="col-lg-9">
+                <div class="row align-items-center">
+                    <div class="col-md-8 text-center text-lg-start">
+                        <!-- 2. ชื่อ-นามสกุล (h1) -->
+                        <h1 class="rainbow-text display-4" style="font-weight: 700;">Supachok</h1>
+                        <h1 class="rainbow-text display-4" style="font-weight: 700;">Chompupuen</h1>
+                    </div>
+                    <div class="col-md-4 text-center text-lg-end mt-3 mt-md-0">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://github.com/0801911027Do" 
+                             alt="GitHub QR Code" 
+                             class="img-fluid rounded border p-1" style="max-width: 120px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- 8. โครงสร้าง Section: About Me -->
+        <section id="about" class="card p-4 p-md-5 mb-4">
+            <h2 class="rainbow-text">ABOUT ME</h2>
+            <!-- 7. เส้นแบ่งย่อหน้า (hr) -->
+            <hr class="styled-hr my-4">
+            
+            <div class="table-responsive">
+                <table class="table table-borderless fs-5 mb-0">
+                    <tbody>
+                        <tr>
+                            <td class="fw-semibold w-25">Name-Surname:</td>
+                            <td>Supachok Chomphuphan</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold">Major:</td>
+                            <!-- 3. สาขาวิชา (em) -->
+                            <td><em>Computer Engineering and Artificial Intelligence</em></td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold">Faculty:</td>
+                            <!-- 4. ชื่อคณะ -->
+                            <td>Engineering and Technology</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-semibold">Institute:</td>
+                            <!-- 5. ชื่อสถาบัน (link) -->
+                            <td><a href="http://pim.ac.th" target="_blank" rel="noopener noreferrer">Panyapiwat Institute of Management</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 6. ประวัติโดยย่อ -->
+        <section id="objective" class="card p-4 p-md-5 mb-4">
+            <h2 class="rainbow-text">OBJECTIVE</h2>
+            <hr class="styled-hr my-4">
+            <p class="fs-5 text-secondary">
+                Junior Computer Engineering intern determined to become a Full Stack
+                Developer, leveraging OOP, AI and database skills to build powerful, userfocused applications.
+            </p>
+        </section>
+
+        <!-- 8. โครงสร้าง Section: Education -->
+        <section id="education" class="card p-4 p-md-5 mb-4">
+            <h2 class="rainbow-text">EDUCATION</h2>
+            <hr class="styled-hr my-4">
+            <div class="mb-4">
+                <h3 class="fs-4 fw-semibold">B.Eng. in Computer Engineering and Artificial Intelligence</h3>
+                <p class="fs-5 fw-medium text-dark mb-1">Panyapiwat Institute of Management | Pak-Kred, Nonthaburi, Thailand</p>
+                <p class="text-muted mb-1">2024 - Present | GPA: 3.20</p>
+            </div>
+            <div>
+                <h3 class="fs-4 fw-semibold">Senior High School in Engineering and Architecture Preparatory</h3>
+                <p class="fs-5 fw-medium text-dark mb-1">Pomnakrachasawatyanon School | Samut Prakan, Thailand</p>
+                <p class="text-muted mb-1">2021 – 2023 | GPA: 3.63</p>
+            </div>
+        </section>
+
+        <!-- 8. โครงสร้าง Section: อื่นๆ -->
+        <section id="activities" class="card p-4 p-md-5 mb-4">
+            <h2 class="rainbow-text">ACTIVITIES</h2>
+            <hr class="styled-hr my-4">
+            <ul class="list-unstyled fs-5">
+                <li class="mb-2">▶ AI for Thai 2025 – AI for Thai (18 Aug, 2025)</li>
+                <li class="mb-2">▶ TECHTALK AI – PIM Creative Learning Space (19 June, 2025)</li>
+            </ul>
+        </section>
+        
+        <section id="military" class="card p-4 p-md-5 mb-4">
+            <h2 class="rainbow-text">MILITARY EXPERIENCE</h2>
+            <hr class="styled-hr my-4">
+            <p class="fs-5 text-secondary">
+                Finish Reserved Officer Training Corps Course (R.O.T.C), 2021-2023
+            </p>
+        </section>
+
+        <section id="experience" class="card p-4 p-md-5 mb-4">
+            <h2 class="rainbow-text">WORK EXPERIENCE</h2>
+            <hr class="styled-hr my-4">
+            <div>
+                <h3 class="fs-4 fw-semibold">Trainee</h3>
+                <p class="fs-5 fw-medium text-dark mb-1">CP All Public Co., Ltd. (7-eleven) | Kalpapruek-Sathorn, Bangkok, Thailand</p>
+                <p class="text-muted mb-2">March 2025 - May 2025</p>
+                <ul class="fs-5 text-secondary ps-4">
+                    <li>Greeted customers warmly and provided excellent customer service.</li>
+                    <li>Operated the cashier system to process payments accurately.</li>
+                    <li>Practiced persuasive selling (upselling) techniques.</li>
+                    <li>Prepared and organized items for delivery riders.</li>
+                    <li>Developed communication and teamwork skills.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 8. โครงสร้าง Section: Skills -->
+        <section id="skills" class="card p-4 p-md-5 mb-4">
+            <h2 class="rainbow-text">SKILLS</h2>
+            <hr class="styled-hr my-4">
+            
+            <!-- === EDIT: Reordered Sections === -->
+
+            <h3 class="fs-4 fw-semibold mb-3">Foreign Language</h3>
+            <div class="fs-5 text-secondary ps-3 mb-4"> <!-- Added mb-4 for spacing -->
+                <p class="mb-1"><strong>English:</strong> Basic (Listening, Speaking, Reading, Writing)</p>
+                <p class="mb-0"><strong>CEFR Level:</strong> A2</p>
+            </div>
+
+            <h3 class="fs-4 fw-semibold mt-5 mb-3">Computer</h3>
+            <ul class="fs-5 text-secondary ps-4 mb-4"> <!-- Added mb-4 for spacing -->
+                <li>Proficient in VS Code and NetBeans for Java development.</li>
+                <li>Skilled in GitHub for version control.</li>
+                <li>Experienced in web development and MySQL.</li>
+            </ul>
+
+            <h3 class="fs-4 fw-semibold mt-5 mb-3">Technical & Soft Skills</h3>
+            <div class="row g-4 fs-5">
+                <div class="col-md-4">
+                    <h4 class="fw-semibold border-bottom pb-2 mb-3">Technical</h4>
+                    <ul class="list-unstyled ps-3">
+                        <li>• Java</li>
+                        <li>• HTML</li>
+                        <li>• CSS</li>
+                        <li>• SQL</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4 class="fw-semibold border-bottom pb-2 mb-3">Soft Skills</h4>
+                    <ul class="list-unstyled ps-3">
+                        <li>• Adaptable</li>
+                        <li>• Team Player</li>
+                        <li>• Diligent</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4 class="fw-semibold border-bottom pb-2 mb-3">&nbsp;</h4> <!-- Empty header for alignment -->
+                    <ul class="list-unstyled ps-3">
+                        <li>• Decisive</li>
+                        <li>• Reliable</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- === End of Edit === -->
+
+        </section>
+
+        <section id="projects" class="card p-4 p-md-5 mb-4">
+            <h2 class="rainbow-text">PROJECTS</h2>
+            <hr class="styled-hr my-4">
+            <div>
+                <h3 class="fs-4 fw-semibold">XO Game with Secure Java Login System (July–Aug 2025)</h3>
+                <ul class="fs-5 text-secondary ps-4 mt-3">
+                    <li>Developed a Java Swing XO game with a secure login system (OOP).</li>
+                    <li>Integrated MySQL for user authentication and game record management.</li>
+                    <li>Developed an intelligent AI opponent using Minimax.</li>
+                    <li><strong>Tools:</strong> Java, Swing, NetBeans, VS Code, MySQL</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="licenses" class="card p-4 p-md-5 mb-4">
+            <h2 class="rainbow-text">LICENSES AND CERTIFICATIONS</h2>
+            <hr class="styled-hr my-4">
+            <ul class="fs-5 text-secondary ps-4">
+                <li>Prompt Engineering with GitHub Copilot – BorntoDev Open Access Academy</li>
+                <!-- EDIT: Removed bullet point using inline style -->
+                <li style="list-style-type: none;">Training on Web Development (HTML, CSS, JS, React, Node.js) (10 Sep, 2025)</li>
+                <li>AgodaTech Camp Day – AI/ML Workshop (27 Nov, 2024)</li>
+            </ul>
+        </section>
+
+        <!-- ช่องทางการติดต่อกลับ  -->
+        <section id="contact" class="card p-4 p-md-5 mb-4">
+            <h2 class="rainbow-text">CONTACT</h2>
+            <hr class="styled-hr my-4">
+            
+            <!-- ใช้ Ordered List (ol) -->
+            <ol class="list-unstyled fs-5">
+                <li class="mb-2">
+                    <strong>Address:</strong> Nonthaburi, Thailand 11120
+                </li>
+                <li class="mb-2">
+                    <strong>Cell:</strong> (+66) 0X-XXX-XXXX 
+                </li>
+               <strong>Email:</strong> s.chompupuen.dev<img src="https://placehold.co/20x20/FFFFFF/000000?text=@&font=roboto" alt="at symbol" style="width: 30px; height: 30px; vertical-align: middle; margin: 0 2px; border-radius: 3px;">example.com
+                <li class="mb-2">
+                    <strong>GitHub:</strong> <a href="https://github.com/0801911027Do" target="_blank" rel="noopener noreferrer">github.com/0801911027Do</a>
+                </li>
+            </ol>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-4 mt-5">
+        <div class="container">
+            <p class="mb-2">&copy; 2025 Supachok Chomphupuen</p>
+            <div>
+                <a href="https://github.com/0801911027Do" target="_blank" rel="noopener noreferrer" class="text-white text-decoration-none mx-2">GitHub</a> |
+                <a href="mailto:supachokchom@gmail.com" class="text-white text-decoration-none mx-2">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            
+
+            const navLinks = document.querySelectorAll('#navbarNav .nav-link');
+            const navToggler = document.querySelector('.navbar-toggler');
+            const navCollapse = document.querySelector('#navbarNav');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    // ปิดเมนูเมื่อคลิกลิงก์
+                    if (navCollapse.classList.contains('show')) {
+                        // สั่งคลิกที่ปุ่ม Toggler เพื่อปิดเมนู
+                        navToggler.click();
+                    }
+                });
+            });
+
+            // --- Logic for Secure Email Link  ---
+            const emailLink = document.getElementById('secure-email-link');
+            if (emailLink) {
+                const user = 's.chompupuen.dev';
+                const domain = 'example.com';
+                const email = user + '@' + domain;
+                
+                emailLink.href = 'mailto:' + email;
+                emailLink.textContent = email; 
+                
+                emailLink.title = 'คลิกเพื่อส่งอีเมล';
+                emailLink.classList.remove('text-dark', 'text-decoration-none');
+                emailLink.classList.add('text-primary');
+            }
+
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
